@@ -1,0 +1,6 @@
+Numara: 244
+ Ad: Merve
+ Soyad: Eren
+ Vize: 11
+ Final: 6
+ Devamsızlık: 3

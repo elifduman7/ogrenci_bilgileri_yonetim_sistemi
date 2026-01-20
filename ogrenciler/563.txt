@@ -1,0 +1,6 @@
+Numara: 563
+Ad: Yasin
+Soyad: Demir
+Vize: 15
+Final: 51
+Devamsızlık: 7

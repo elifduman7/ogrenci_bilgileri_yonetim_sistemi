@@ -1,0 +1,6 @@
+Numara: 777
+Ad: Elif
+Soyad: Duman
+Vize: 89
+Final: 100
+Devamsızlık: 8

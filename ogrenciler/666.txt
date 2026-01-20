@@ -1,0 +1,6 @@
+Numara: 666
+Ad: ülkü
+Soyad: atila
+Vize: 56
+Final: 71
+Devamsızlık: 3

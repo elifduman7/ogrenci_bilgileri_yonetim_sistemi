@@ -1,0 +1,6 @@
+Numara: 234
+Ad: kenan
+Soyad: yasan
+Vize: 90
+Final: 65
+Devamsızlık: 0

@@ -1,0 +1,6 @@
+Numara: 12
+Ad: Emirhan
+Soyad: Şahin
+Vize: 100
+Final: 100
+Devamsızlık: 4

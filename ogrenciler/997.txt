@@ -1,0 +1,6 @@
+Numara: 997
+Ad: Hüseyin
+Soyad: Kaya
+Vize: 100
+Final: 100
+Devamsızlık: 15

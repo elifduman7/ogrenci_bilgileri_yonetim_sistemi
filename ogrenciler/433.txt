@@ -1,0 +1,6 @@
+Numara: 433
+Ad: Ayşe
+Soyad: Aslan
+Vize: 67
+Final: 51
+Devamsizlik: 2

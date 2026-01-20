@@ -1,0 +1,6 @@
+Numara: 223
+Ad: deniz
+Soyad: yıldız
+Vize: 23
+Final: 44
+Devamsızlık: 5
